@@ -1,0 +1,29 @@
+label,text
+billing,I was charged twice for my subscription this month
+billing,Can you explain why my invoice is higher than usual
+billing,I need a refund for the last payment
+billing,My credit card payment failed but money was deducted
+billing,Please update the billing address on my account
+billing,I want to change my payment method
+billing,The subscription renewal price looks incorrect
+technical,The app crashes whenever I open the dashboard
+technical,I am getting an error while uploading my file
+technical,The website is very slow and sometimes does not load
+technical,Notifications are not working on my phone
+technical,The API returns a server error for every request
+technical,The mobile app freezes after the latest update
+technical,I see a timeout error when calling the API
+account,I forgot my password and cannot login
+account,Please help me change my email address
+account,My account is locked after too many attempts
+account,I want to delete my user account
+account,Two factor authentication is not sending the code
+account,I need to reset my password and verify my login
+account,My profile email and account settings are wrong
+delivery,My package has not arrived yet
+delivery,The order tracking link is not updating
+delivery,I received the wrong item in my order
+delivery,Can I change my delivery address
+delivery,The courier marked my package as delivered but I did not receive it
+delivery,My order is delayed and the tracking page has no update
+delivery,The delivery address on my package is incorrect
